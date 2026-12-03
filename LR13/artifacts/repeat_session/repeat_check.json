@@ -1,0 +1,18 @@
+{
+  "repeat_finished_at": "2026-12-03T18:58:10.220583+00:00",
+  "repeats": 10,
+  "s_A": {
+    "fid": 1.400517515944113,
+    "fid_inf": 2.4184641591189124,
+    "kid": 3.1510195513180848
+  },
+  "max_abs_difference_by_subset": {
+    "fid": 0.0,
+    "fid_inf": 0.0,
+    "kid": 0.0
+  },
+  "same_classification": true,
+  "same_protocol": true,
+  "features_sha256": "03ae37a06b7f2d62ab7606950e96e0c8d7f094c25bd521ba6b6dcf4bad1a494e",
+  "combined_archive_sha256": "69c53a6c06720220f1bcf1fb89924c02e138012b0c8a4a62103e93c94e8b01d8"
+}

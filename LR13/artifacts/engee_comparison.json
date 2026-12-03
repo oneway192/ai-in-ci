@@ -1,0 +1,32 @@
+{
+  "fid": {
+    "A": {
+      "delta": 5.409808526530043,
+      "within_2s": false
+    },
+    "B": {
+      "delta": 5.856872165635622,
+      "within_2s": false
+    }
+  },
+  "fid_inf": {
+    "A": {
+      "delta": 5.388074878951301,
+      "within_2s": false
+    },
+    "B": {
+      "delta": 6.074582752093335,
+      "within_2s": false
+    }
+  },
+  "kid": {
+    "A": {
+      "delta": 15.196735109074325,
+      "within_2s": false
+    },
+    "B": {
+      "delta": 15.350552246256939,
+      "within_2s": false
+    }
+  }
+}

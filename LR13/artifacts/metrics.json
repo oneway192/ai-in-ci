@@ -1,0 +1,46 @@
+[
+  {
+    "metric": "fid",
+    "A": 231.88980852653003,
+    "s_A": 1.400517515944113,
+    "B": 229.3968721656356,
+    "delta": -2.4929363608944186,
+    "abs_delta_over_s": 1.7800108406454933,
+    "exceeds_2s": false,
+    "tolerance": 46.37796170530601,
+    "exceeds_tolerance": false
+  },
+  {
+    "metric": "fid_inf",
+    "A": 229.4780748789513,
+    "s_A": 2.4184641591189124,
+    "B": 228.15458275209335,
+    "delta": -1.323492126857957,
+    "abs_delta_over_s": 0.5472448793039495,
+    "exceeds_2s": false,
+    "tolerance": 45.89561497579027,
+    "exceeds_tolerance": false
+  },
+  {
+    "metric": "kid",
+    "A": 330.1487351090743,
+    "s_A": 3.1510195513180848,
+    "B": 332.47955224625696,
+    "delta": 2.3308171371826347,
+    "abs_delta_over_s": 0.7397025309499092,
+    "exceeds_2s": false,
+    "tolerance": 66.02974702181487,
+    "exceeds_tolerance": false
+  },
+  {
+    "metric": "seconds",
+    "A": 3.521345620602369,
+    "s_A": 0.28305389871094033,
+    "B": 3.747748554870486,
+    "delta": 0.22640293426811686,
+    "abs_delta_over_s": 0.7998580316299532,
+    "exceeds_2s": false,
+    "tolerance": 0.7042691241204739,
+    "exceeds_tolerance": false
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "variant": 7,
+  "dataset": "disc_rect",
+  "seed_training": 101,
+  "seeds": [101, 102, 103, 104, 105],
+  "sizes": [125, 250, 500, 1000, 2000],
+  "threads": 4,
+  "tolerance_fraction": 0.20,
+  "engee_reference": {
+    "fid": {"A": 226.48, "s_A": 1.63, "B": 223.54},
+    "fid_inf": {"A": 224.09, "s_A": 1.33, "B": 222.08},
+    "kid": {"A": 314.952, "s_A": 2.744, "B": 317.129}
+  }
+}
