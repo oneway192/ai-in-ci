@@ -1,0 +1,18 @@
+{
+  "variant": 7,
+  "demo_variant": 1,
+  "preferred_environment": "Engee CPU",
+  "threads": 4,
+  "seeds": [101, 102, 103, 104, 105],
+  "diagnostic_seed": 101,
+  "snapshots": [100, 300, 700, 1000],
+  "sample_seed": 7,
+  "samples_per_mode": 32,
+  "primary_metric": "coverage",
+  "tolerances": {"nn_psnr": 0.5, "coverage": 0.10, "diversity": 0.05},
+  "engee_reference": {
+    "nn_psnr": {"A": 20.83, "s_A": 0.40, "B": 21.00},
+    "coverage": {"A": 0.611, "s_A": 0.088, "B": 0.624},
+    "diversity": {"A": 0.760, "s_A": 0.034, "B": 0.752}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "nn_psnr": {
+    "A": {
+      "delta": 0.24225761413574531,
+      "within_2s": true
+    },
+    "B": {
+      "delta": -0.1447772979736328,
+      "within_2s": true
+    }
+  },
+  "coverage": {
+    "A": {
+      "delta": 0.04427343750000001,
+      "within_2s": true
+    },
+    "B": {
+      "delta": -0.031031249999999955,
+      "within_2s": true
+    }
+  },
+  "diversity": {
+    "A": {
+      "delta": -0.017205510139465363,
+      "within_2s": true
+    },
+    "B": {
+      "delta": -0.01379866790771489,
+      "within_2s": true
+    }
+  }
+}

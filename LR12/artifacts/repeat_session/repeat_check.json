@@ -1,0 +1,42 @@
+{
+  "verification_source": "Сверка CSV и паспортов в консоли Engee. Локальные CSV и паспорт совпадают с файлами Engee по SHA-256.",
+  "repeat_trainings": 10,
+  "quality_max_abs_difference_by_seed_and_mode": {
+    "nn_psnr": 0.0,
+    "coverage": 0.0,
+    "diversity": 0.0
+  },
+  "identical_quality_values": true,
+  "same_settings": true,
+  "same_environment": true,
+  "verdict_repeat": "эффект не найден при пяти seed",
+  "repeat_started_at": "2026-12-03T13:31:04.716309+00:00",
+  "repeat_finished_at": "2026-12-03T13:41:09.122348+00:00",
+  "mean_seconds_repeat_rounded": {
+    "A": 61.658,
+    "B": 57.612
+  },
+  "repeat_archive_engee_path": "/user/ai-in-ci/LR12/lr12_engee_repeat.zip",
+  "repeat_archive_sha256": "5137ceffc5bb7d6afd3a67750fb6cf146cb79e801a31b17a330baa027b08279a",
+  "quality_classes_match": true,
+  "quality_thresholds_exceeded": {
+    "nn_psnr": {
+      "exceeds_2s": false,
+      "exceeds_tolerance": false
+    },
+    "coverage": {
+      "exceeds_2s": false,
+      "exceeds_tolerance": false
+    },
+    "diversity": {
+      "exceeds_2s": false,
+      "exceeds_tolerance": false
+    }
+  },
+  "repeat_file_sha256": {
+    "per_seed_metrics.csv": "a24fc60a45386a8783b62611687fefa97312871f8258cb8c28e58c4f0a2859e9",
+    "passport.json": "04b8d5039e33c3ee721b4c6345e78a944a61a1b06aa2a0a58a8d7e68eb8bb1a6",
+    "training_curves.png": "845f652d32bf851ef6932c286b01ca947ec29ead8284e2c78c5880fc73aef7f3"
+  },
+  "chart_matches_primary_by_sha256": true
+}

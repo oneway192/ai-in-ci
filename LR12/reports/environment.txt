@@ -1,0 +1,36 @@
+Основной прогон
+engee=26.11.2-H1
+platform=Linux-6.8.0-136-generic-x86_64-with-glibc2.35
+python=3.11.11
+torch=2.4.1+cpu
+cuda_build=null
+device=cpu
+torch_threads=4
+torch_interop_threads=112
+available_cpus=112
+numpy=2.1.3
+pillow=11.1.0
+matplotlib=3.10.1
+dataset_seed=7
+n_eval=1024
+coverage_k=20
+finished_at=2026-12-03T13:21:09.559303+00:00
+
+SHA-256 исходников
+lab07_lib.py  d84b83a878f55e95289d76a788dc9fa84d3249d0d33aa719d9db8d6792fd2698
+lab11_lib.py  88b6083ffa28bd26ce2c6f4e9c142babae7398eb89185636aaa3207dfe7f396b
+lab12_experiment.py  160b97fc0ce45076ac56c263ec404685d3918e9695a9fb01c24ad4e05df67bfc
+lab12_lib.py  917cf8e241f6d565fb730404def628bc694174fd547eccce2fd66046df7158b4
+
+Контрольная среда преподавателя
+engee=26.8.2-H3, 26.9.2-H4
+python=3.11
+torch=2.4.1
+device=cpu
+
+Повтор в отдельном процессе той же среды
+started_at=2026-12-03T13:31:04.716309+00:00
+finished_at=2026-12-03T13:41:09.122348+00:00
+same_environment=true
+same_settings=true
+repeat_passport_sha256=04b8d5039e33c3ee721b4c6345e78a944a61a1b06aa2a0a58a8d7e68eb8bb1a6

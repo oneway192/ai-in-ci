@@ -1,0 +1,151 @@
+{
+  "settings": {
+    "variant": 7,
+    "demo_variant": 1,
+    "preferred_environment": "Engee CPU",
+    "threads": 4,
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "diagnostic_seed": 101,
+    "snapshots": [
+      100,
+      300,
+      700,
+      1000
+    ],
+    "sample_seed": 7,
+    "samples_per_mode": 32,
+    "primary_metric": "coverage",
+    "tolerances": {
+      "nn_psnr": 0.5,
+      "coverage": 0.1,
+      "diversity": 0.05
+    },
+    "engee_reference": {
+      "nn_psnr": {
+        "A": 20.83,
+        "s_A": 0.4,
+        "B": 21.0
+      },
+      "coverage": {
+        "A": 0.611,
+        "s_A": 0.088,
+        "B": 0.624
+      },
+      "diversity": {
+        "A": 0.76,
+        "s_A": 0.034,
+        "B": 0.752
+      }
+    }
+  },
+  "dataset_seed": 7,
+  "n_eval": 1024,
+  "coverage_k": 20,
+  "groups": {
+    "demo": {
+      "dataset": "disc",
+      "A": {
+        "z": 32,
+        "gw": 1.0,
+        "bn": true,
+        "lr_g": 0.002,
+        "lr_d": 0.002,
+        "beta1": 0.9,
+        "loss": "nonsat",
+        "steps": 1000,
+        "batch": 64,
+        "n_critic": 1,
+        "smooth": 1.0,
+        "noise": 0.0,
+        "sn": false,
+        "gp": 10.0,
+        "drop": 0.0,
+        "n_train": 4096
+      },
+      "B": {
+        "z": 32,
+        "gw": 1.0,
+        "bn": true,
+        "lr_g": 0.002,
+        "lr_d": 0.002,
+        "beta1": 0.9,
+        "loss": "nonsat",
+        "steps": 1000,
+        "batch": 64,
+        "n_critic": 1,
+        "smooth": 0.9,
+        "noise": 0.0,
+        "sn": false,
+        "gp": 10.0,
+        "drop": 0.0,
+        "n_train": 4096
+      }
+    },
+    "variant": {
+      "dataset": "disc",
+      "A": {
+        "z": 32,
+        "gw": 1.0,
+        "bn": true,
+        "lr_g": 0.0002,
+        "lr_d": 0.002,
+        "beta1": 0.5,
+        "loss": "nonsat",
+        "steps": 1000,
+        "batch": 64,
+        "n_critic": 1,
+        "smooth": 1.0,
+        "noise": 0.0,
+        "sn": false,
+        "gp": 10.0,
+        "drop": 0.0,
+        "n_train": 4096
+      },
+      "B": {
+        "z": 32,
+        "gw": 1.0,
+        "bn": true,
+        "lr_g": 0.0002,
+        "lr_d": 0.002,
+        "beta1": 0.5,
+        "loss": "nonsat",
+        "steps": 1000,
+        "batch": 64,
+        "n_critic": 1,
+        "smooth": 0.9,
+        "noise": 0.0,
+        "sn": false,
+        "gp": 10.0,
+        "drop": 0.0,
+        "n_train": 4096
+      }
+    }
+  },
+  "environment": {
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+    "python": "3.11.11",
+    "torch": "2.4.1+cpu",
+    "cuda_build": null,
+    "device": "cpu",
+    "torch_threads": 4,
+    "torch_interop_threads": 112,
+    "available_cpus": 112,
+    "numpy": "2.1.3",
+    "pillow": "11.1.0",
+    "matplotlib": "3.10.1",
+    "source_sha256": {
+      "lab07_lib.py": "d84b83a878f55e95289d76a788dc9fa84d3249d0d33aa719d9db8d6792fd2698",
+      "lab11_lib.py": "88b6083ffa28bd26ce2c6f4e9c142babae7398eb89185636aaa3207dfe7f396b",
+      "lab12_experiment.py": "160b97fc0ce45076ac56c263ec404685d3918e9695a9fb01c24ad4e05df67bfc",
+      "lab12_lib.py": "917cf8e241f6d565fb730404def628bc694174fd547eccce2fd66046df7158b4"
+    }
+  },
+  "finished_at": "2026-12-03T13:41:09.122348+00:00",
+  "status": "AWAITING_VISUAL_REVIEW"
+}
