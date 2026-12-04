@@ -1,0 +1,25 @@
+{
+  "model": "stabilityai/sd-turbo",
+  "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "prompt": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people",
+  "seed": 101,
+  "steps": 1,
+  "guidance_scale": 0.0,
+  "size": [
+    512,
+    512
+  ],
+  "dtype": "float32",
+  "device": "cpu",
+  "threads": 3,
+  "interop_threads": 1,
+  "torch": "2.4.1+cpu",
+  "diffusers": "0.32.2",
+  "transformers": "4.57.6",
+  "generated_utc": "2026-12-03T19:36:28.075208+00:00",
+  "style_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Vassily_Kandinsky%2C_1913_-_Composition_7.jpg/960px-Vassily_Kandinsky%2C_1913_-_Composition_7.jpg",
+  "hashes": {
+    "content_c2.png": "ed701caf811fcb0f2337d017ccbd3fa6f2c531e2da7b7a0a15505b788e6aab19",
+    "style_kandinsky.jpg": "afb43a421affc3827731210fd986f882c13959139bf1507d92f4e8f281d20773"
+  }
+}

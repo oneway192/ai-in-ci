@@ -1,0 +1,23 @@
+{
+  "variant": 7,
+  "context": 2,
+  "factor": "ratio_1e-2_to_1e-3",
+  "content": "content_c2.png",
+  "style": "style_kandinsky.jpg",
+  "threads": 3,
+  "interop_threads": 1,
+  "style_scale": 10000,
+  "fixed": {
+    "size": 192,
+    "content_layer": "relu4_2",
+    "style_layers": ["relu1_1", "relu2_1", "relu3_1", "relu4_1", "relu5_1"],
+    "init": "content",
+    "steps": 40,
+    "color": "full",
+    "seed": 101
+  },
+  "ratio": {"A": 0.01, "B": 0.001},
+  "tolerances": {"content_dist": 0.03, "style_dist": 0.03, "ssim": 0.03, "color_dist": 0.005, "seconds_relative": 0.2},
+  "expected": {"content_dist": "increase_beyond_tolerance", "style_dist": "decrease_beyond_tolerance", "ssim": "decrease_beyond_tolerance", "color_dist": "decrease_within_tolerance", "seconds": "within_tolerance", "repeat": "pixel_sha256_equal"},
+  "thread_check": 1
+}

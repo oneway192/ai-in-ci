@@ -1,0 +1,16 @@
+{
+  "A_repeat": {
+    "equal": true,
+    "pixels_with_difference": 0,
+    "max_channel_abs_difference": 0,
+    "equal_metrics": true,
+    "pixel_sha256": "8463312a577d02e78456f1df2e6780bb87ab0c9fcaccd03301889e18c16af6fd"
+  },
+  "A_one_thread": {
+    "equal": false,
+    "pixels_with_difference": 36683,
+    "max_channel_abs_difference": 85,
+    "equal_metrics": false,
+    "pixel_sha256": "ae12ecd1254ffa826fffb67f0a27fcc1ed567d30671e9d28b222ff76d1fe883c"
+  }
+}

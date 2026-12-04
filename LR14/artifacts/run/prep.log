@@ -1,0 +1,33 @@
+2026-12-03T19:33:24+00:00
+400000 100000
+17179869184
+https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Vassily_Kandinsky%2C_1913_-_Composition_7.jpg/960px-Vassily_Kandinsky%2C_1913_-_Composition_7.jpg
+Loading stabilityai/sd-turbo b261bac6fd2cf515557d5d0707481eafa0485ec2
+Cannot initialize model with low cpu memory usage because `accelerate` was not found in the environment. Defaulting to `low_cpu_mem_usage=False`. It is strongly recommended to install `accelerate` for faster and less memory-intense model loading. You can do so with: 
+```
+pip install accelerate
+```
+.
+
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]
+Fetching 12 files:  67%|██████▋   | 8/12 [00:01<00:00,  7.78it/s]
+Fetching 12 files:  75%|███████▌  | 9/12 [00:19<00:06,  2.18s/it]
+Fetching 12 files:  83%|████████▎ | 10/12 [00:20<00:04,  2.07s/it]
+Fetching 12 files:  92%|█████████▏| 11/12 [00:55<00:05,  5.03s/it]
+Fetching 12 files: 100%|██████████| 12/12 [01:56<00:00,  9.70s/it]
+Fetching 12 files: 100%|██████████| 12/12 [01:56<00:00,  9.70s/it]
+
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  7.31it/s]
+Loading pipeline components...:  40%|████      | 2/5 [00:01<00:03,  1.08s/it]
+Loading pipeline components...:  60%|██████    | 3/5 [00:18<00:16,  8.13s/it]
+Loading pipeline components...:  80%|████████  | 4/5 [00:18<00:05,  5.01s/it]`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading pipeline components...: 100%|██████████| 5/5 [00:19<00:00,  3.42s/it]
+Loading pipeline components...: 100%|██████████| 5/5 [00:19<00:00,  3.85s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+Generating seed 101
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:07<00:00,  7.74s/it]
+100%|██████████| 1/1 [00:07<00:00,  7.74s/it]

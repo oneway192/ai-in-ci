@@ -1,0 +1,6 @@
+metric,A,B,delta,tolerance,exceeded,reference_A,reference_B,reference_delta,reference_exceeded,A_minus_reference,B_minus_reference
+content_dist,0.5917,0.8765,0.2848,0.03,True,0.5909,0.8785,0.2876,True,0.0008,-0.0020
+style_dist,0.3759,0.2719,-0.1040,0.03,True,0.3769,0.2766,-0.1003,True,-0.0010,-0.0047
+ssim,0.6587,0.6119,-0.0468,0.03,True,0.6578,0.6215,-0.0363,True,0.0009,-0.0096
+color_dist,0.0576,0.0551,-0.0025,0.005,False,0.0574,0.0555,-0.0019,False,0.0002,-0.0004
+seconds,15.086,13.527,-1.559,3.0172,False,14.3,14.9000,0.6000,False,0.786,-1.3730
