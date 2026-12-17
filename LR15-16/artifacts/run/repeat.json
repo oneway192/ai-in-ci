@@ -1,0 +1,11 @@
+{
+  "label": "A1",
+  "sha_raw_saved": "d9a62ade70c37fdad239103f0420baabc721ba332482ac847c7a0a2528f5d4a2",
+  "sha_raw_repeat": "d9a62ade70c37fdad239103f0420baabc721ba332482ac847c7a0a2528f5d4a2",
+  "sha_final_saved": "78b0cb59587354309a4d3eaea269cb8674b4fd42d8b875b0f2d378318e1d5d00",
+  "sha_final_repeat": "c47fb4386d3e614b68ce53bf2e758e4224b7b3a797e904fc27ad18a3852de2ec",
+  "raw_equal": true,
+  "final_equal": false,
+  "equal": false,
+  "utc": "2026-12-17T20:37:21+00:00"
+}

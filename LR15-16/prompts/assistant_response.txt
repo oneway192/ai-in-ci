@@ -1,0 +1,58 @@
+```json
+[
+  {
+    "subject": "Curving bicycle lanes alongside an orange tram",
+    "setting": "Square cityscape with a layered geometric skyline",
+    "style": "flat vector illustration",
+    "lighting": "Flat shadowless light",
+    "palette": ["teal", "orange"],
+    "composition": "centered",
+    "avoid": ["people", "text"]
+  },
+  {
+    "subject": "Planted rooftops and leafy courtyards",
+    "setting": "Square cityscape with a layered geometric skyline",
+    "style": "flat vector illustration",
+    "lighting": "Flat shadowless light",
+    "palette": ["teal", "orange"],
+    "composition": "centered",
+    "avoid": ["people", "text"]
+  },
+  {
+    "subject": "Teal night towers with lit orange windows",
+    "setting": "Square cityscape with a layered geometric skyline",
+    "style": "flat vector illustration",
+    "lighting": "Flat blocks of window light",
+    "palette": ["teal", "orange"],
+    "composition": "centered",
+    "avoid": ["people", "text"]
+  },
+  {
+    "subject": "Old district row houses with stepped brick facades",
+    "setting": "Square cityscape with a layered geometric skyline",
+    "style": "flat vector illustration",
+    "lighting": "Flat shadowless light",
+    "palette": ["teal", "orange"],
+    "composition": "centered",
+    "avoid": ["people", "text"]
+  },
+  {
+    "subject": "River embankment framed by two arched bridges",
+    "setting": "Square cityscape with a layered geometric skyline",
+    "style": "flat vector illustration",
+    "lighting": "Flat shadowless light",
+    "palette": ["teal", "orange"],
+    "composition": "centered",
+    "avoid": ["people", "text"]
+  },
+  {
+    "subject": "Public park with twin fountains and rounded trees",
+    "setting": "Square cityscape with a layered geometric skyline",
+    "style": "flat vector illustration",
+    "lighting": "Flat shadowless light",
+    "palette": ["teal", "orange"],
+    "composition": "centered",
+    "avoid": ["people", "text"]
+  }
+]
+```

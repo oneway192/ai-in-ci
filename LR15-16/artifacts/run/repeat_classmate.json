@@ -1,0 +1,45 @@
+{
+  "label": "A1",
+  "sha_raw_saved": "d9a62ade70c37fdad239103f0420baabc721ba332482ac847c7a0a2528f5d4a2",
+  "sha_final_saved": "78b0cb59587354309a4d3eaea269cb8674b4fd42d8b875b0f2d378318e1d5d00",
+  "variant": 7,
+  "seed": 101,
+  "sha_raw_repeat": "d9a62ade70c37fdad239103f0420baabc721ba332482ac847c7a0a2528f5d4a2",
+  "sha_final_repeat": "c47fb4386d3e614b68ce53bf2e758e4224b7b3a797e904fc27ad18a3852de2ec",
+  "utc": "2026-12-17T22:45:00+00:00",
+  "original_software": {
+    "python": "3.11.11",
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-137-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.4.1+cpu",
+      "torchvision": "0.19.1+cpu",
+      "diffusers": "0.32.2",
+      "transformers": "4.57.6",
+      "numpy": "2.1.3",
+      "Pillow": "11.1.0",
+      "safetensors": "0.8.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "peer_software": {
+    "python": "3.11.11",
+    "machine": "x86_64",
+    "platform": "Linux-6.8.0-137-generic-x86_64-with-glibc2.35",
+    "packages": {
+      "torch": "2.4.1+cpu",
+      "torchvision": "0.19.1+cpu",
+      "diffusers": "0.32.2",
+      "transformers": "4.57.6",
+      "numpy": "2.1.3",
+      "Pillow": "11.1.0",
+      "safetensors": "0.8.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "same_software": true,
+  "package_differences": {},
+  "raw_equal": true,
+  "final_equal": false,
+  "equal": false
+}

@@ -1,0 +1,6 @@
+# Учебные входы и локальные комплекты, не предназначенные для публикации.
+*.zip
+*.numbers
+/artifacts/run/private/
+/artifacts/reproduction*/
+*.tmp

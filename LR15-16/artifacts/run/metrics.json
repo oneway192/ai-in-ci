@@ -1,0 +1,201 @@
+{
+  "by_image": [
+    {
+      "id": "A1",
+      "theme": "bicycle lanes and trams",
+      "seed": 101,
+      "clip_brief_raw": 24.34,
+      "clip_brief_final": 18.66,
+      "clip_theme_final": 25.94,
+      "edge_final": 0.11542300879955292,
+      "content_dist": 0.601,
+      "style_dist": 0.6309,
+      "ssim": 0.5912,
+      "color_dist": 0.0624
+    },
+    {
+      "id": "A2",
+      "theme": "green rooftops and courtyards",
+      "seed": 102,
+      "clip_brief_raw": 24.16,
+      "clip_brief_final": 17.51,
+      "clip_theme_final": 24.16,
+      "edge_final": 0.1323346644639969,
+      "content_dist": 0.6429,
+      "style_dist": 0.7592,
+      "ssim": 0.6906,
+      "color_dist": 0.095
+    },
+    {
+      "id": "A3",
+      "theme": "a night city with lit windows",
+      "seed": 103,
+      "clip_brief_raw": 26.5,
+      "clip_brief_final": 20.73,
+      "clip_theme_final": 25.46,
+      "edge_final": 0.1505153924226761,
+      "content_dist": 0.724,
+      "style_dist": 0.8908,
+      "ssim": 0.6557,
+      "color_dist": 0.1096
+    },
+    {
+      "id": "A4",
+      "theme": "an old district with brick facades",
+      "seed": 104,
+      "clip_brief_raw": 18.52,
+      "clip_brief_final": 17.13,
+      "clip_theme_final": 23.1,
+      "edge_final": 0.14439553022384644,
+      "content_dist": 0.689,
+      "style_dist": 0.8145,
+      "ssim": 0.6187,
+      "color_dist": 0.0322
+    },
+    {
+      "id": "A5",
+      "theme": "a river embankment with bridges",
+      "seed": 105,
+      "clip_brief_raw": 27.36,
+      "clip_brief_final": 14.03,
+      "clip_theme_final": 23.75,
+      "edge_final": 0.1089773178100586,
+      "content_dist": 0.7178,
+      "style_dist": 0.5816,
+      "ssim": 0.4542,
+      "color_dist": 0.0284
+    },
+    {
+      "id": "A6",
+      "theme": "a public park with fountains",
+      "seed": 106,
+      "clip_brief_raw": 25.38,
+      "clip_brief_final": 17.56,
+      "clip_theme_final": 23.93,
+      "edge_final": 0.11247943341732025,
+      "content_dist": 0.6531,
+      "style_dist": 0.621,
+      "ssim": 0.5835,
+      "color_dist": 0.0698
+    },
+    {
+      "id": "B1",
+      "theme": "bicycle lanes and trams",
+      "seed": 101,
+      "clip_brief_raw": 24.23,
+      "clip_brief_final": 19.5,
+      "clip_theme_final": 21.47,
+      "edge_final": 0.1264294981956482,
+      "content_dist": 0.579,
+      "style_dist": 0.6977,
+      "ssim": 0.6513,
+      "color_dist": 0.0668
+    },
+    {
+      "id": "B2",
+      "theme": "green rooftops and courtyards",
+      "seed": 102,
+      "clip_brief_raw": 22.24,
+      "clip_brief_final": 15.45,
+      "clip_theme_final": 20.95,
+      "edge_final": 0.12734884023666382,
+      "content_dist": 0.6869,
+      "style_dist": 0.7494,
+      "ssim": 0.6388,
+      "color_dist": 0.1033
+    },
+    {
+      "id": "B3",
+      "theme": "a night city with lit windows",
+      "seed": 103,
+      "clip_brief_raw": 22.5,
+      "clip_brief_final": 19.32,
+      "clip_theme_final": 24.27,
+      "edge_final": 0.1492752581834793,
+      "content_dist": 0.7505,
+      "style_dist": 0.845,
+      "ssim": 0.6888,
+      "color_dist": 0.0693
+    },
+    {
+      "id": "B4",
+      "theme": "an old district with brick facades",
+      "seed": 104,
+      "clip_brief_raw": 13.6,
+      "clip_brief_final": 14.32,
+      "clip_theme_final": 21.53,
+      "edge_final": 0.11738476157188416,
+      "content_dist": 0.7438,
+      "style_dist": 0.6076,
+      "ssim": 0.49,
+      "color_dist": 0.0084
+    },
+    {
+      "id": "B5",
+      "theme": "a river embankment with bridges",
+      "seed": 105,
+      "clip_brief_raw": 25.26,
+      "clip_brief_final": 19.52,
+      "clip_theme_final": 22.89,
+      "edge_final": 0.11251027882099152,
+      "content_dist": 0.6569,
+      "style_dist": 0.5874,
+      "ssim": 0.5098,
+      "color_dist": 0.0254
+    },
+    {
+      "id": "B6",
+      "theme": "a public park with fountains",
+      "seed": 106,
+      "clip_brief_raw": 16.06,
+      "clip_brief_final": 12.77,
+      "clip_theme_final": 23.89,
+      "edge_final": 0.11824949085712433,
+      "content_dist": 0.7185,
+      "style_dist": 0.6537,
+      "ssim": 0.5415,
+      "color_dist": 0.0467
+    }
+  ],
+  "by_series": {
+    "A": {
+      "means": {
+        "clip_brief_raw": 24.376666666666665,
+        "clip_brief_final": 17.60333333333333,
+        "clip_theme_final": 24.39,
+        "edge_final": 0.12735422452290854,
+        "content_dist": 0.6713,
+        "style_dist": 0.7163333333333334,
+        "ssim": 0.5989833333333333,
+        "color_dist": 0.06623333333333334
+      },
+      "diversity_raw": 0.2627,
+      "diversity_final": 0.2417
+    },
+    "B": {
+      "means": {
+        "clip_brief_raw": 20.648333333333333,
+        "clip_brief_final": 16.813333333333333,
+        "clip_theme_final": 22.5,
+        "edge_final": 0.1251996879776319,
+        "content_dist": 0.6892666666666667,
+        "style_dist": 0.6901333333333333,
+        "ssim": 0.5867,
+        "color_dist": 0.053316666666666665
+      },
+      "diversity_raw": 0.3325,
+      "diversity_final": 0.3075
+    }
+  },
+  "paired_clip_brief_final_A_minus_B": [
+    -0.84,
+    2.06,
+    1.41,
+    2.81,
+    -5.49,
+    4.79
+  ],
+  "mean_delta": 0.79,
+  "practical_winner": "no_practical_difference",
+  "threshold_points": 2.0
+}

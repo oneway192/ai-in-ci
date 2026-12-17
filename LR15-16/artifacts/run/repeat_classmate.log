@@ -1,0 +1,18 @@
+UTC: 2026-12-17T22:43:37.930  Julia: 1.12.6  Source: /user/LR15-16-repeat.zip
+Входы проверены; вариант 7, A1, seed=101.
+Используется готовый Python; pip не вызывается.
+Peer environment: {"python": "3.11.11", "machine": "x86_64", "platform": "Linux-6.8.0-137-generic-x86_64-with-glibc2.35", "packages": {"torch": "2.4.1+cpu", "torchvision": "0.19.1+cpu", "diffusers": "0.32.2", "transformers": "4.57.6", "numpy": "2.1.3", "Pillow": "11.1.0", "safetensors": "0.8.0", "huggingface-hub": "0.36.2"}}
+Package differences: {}
+Generating A1 from the original prompt and seed...
+Cannot initialize model with low cpu memory usage because `accelerate` was not found in the environment. Defaulting to `low_cpu_mem_usage=False`. It is strongly recommended to install `accelerate` for faster and less memory-intense model loading. You can do so with: 
+```
+pip install accelerate
+```
+.
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  9.27it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:11<00:08,  4.31s/it]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  80%|████████  | 4/5 [00:12<00:02,  2.98s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:13<00:00,  2.49s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:13<00:00,  2.72s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+Stylizing A1 and applying the original sharpening...
+raw_equal=True; final_equal=False
+Result: /user/LR1516_repeat_v7/run-wolCuc/repeat_classmate.json
+REPEAT_FINISHED; поля совпадения следует читать из JSON, не из кода завершения.

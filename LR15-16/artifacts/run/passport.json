@@ -1,0 +1,114 @@
+{
+  "started_utc": "2026-12-17T20:22:33+00:00",
+  "protocol_confirmed_before_generation": true,
+  "config": {
+    "variant": 7,
+    "client": 2,
+    "study": "origin of prompt (A: assistant, B: student)",
+    "brief": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people",
+    "themes": [
+      "bicycle lanes and trams",
+      "green rooftops and courtyards",
+      "a night city with lit windows",
+      "an old district with brick facades",
+      "a river embankment with bridges",
+      "a public park with fountains"
+    ],
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "prompts": {
+      "A": [
+        "Curving bicycle lanes alongside an orange tram, Square cityscape with a layered geometric skyline, flat vector illustration, Flat shadowless light, teal and orange colors, centered composition, no people, no text",
+        "Planted rooftops and leafy courtyards, Square cityscape with a layered geometric skyline, flat vector illustration, Flat shadowless light, teal and orange colors, centered composition, no people, no text",
+        "Teal night towers with lit orange windows, Square cityscape with a layered geometric skyline, flat vector illustration, Flat blocks of window light, teal and orange colors, centered composition, no people, no text",
+        "Old district row houses with stepped brick facades, Square cityscape with a layered geometric skyline, flat vector illustration, Flat shadowless light, teal and orange colors, centered composition, no people, no text",
+        "River embankment framed by two arched bridges, Square cityscape with a layered geometric skyline, flat vector illustration, Flat shadowless light, teal and orange colors, centered composition, no people, no text",
+        "Public park with twin fountains and rounded trees, Square cityscape with a layered geometric skyline, flat vector illustration, Flat shadowless light, teal and orange colors, centered composition, no people, no text"
+      ],
+      "B": [
+        "Square podcast cover. A bike lane and a tram in the foreground, with a skyline of high-rise buildings in the background. Flat geometric shapes, teal and orange palette, no people, no text.",
+        "Square podcast cover. Rooftops with trees and a green courtyard in the foreground, with city towers in the background. Flat geometric shapes, teal and orange palette, no people, no text.",
+        "Square podcast cover. Houses with glowing windows in the foreground, with dark skyscraper silhouettes in the background. Flat geometric shapes, teal and orange palette, no people, no text.",
+        "Square podcast cover. Brick facades and a narrow street in the foreground, with rooftops and a bell tower in the background. Flat geometric shapes, teal and orange palette, no people, no text.",
+        "Square podcast cover. A river and an arched bridge in the foreground, with a city skyline and a second bridge in the background. Flat geometric shapes, teal and orange palette, no people, no text.",
+        "Square podcast cover. Fountains and an avenue in the foreground, with city buildings behind the trees in the background. Flat geometric shapes, teal and orange palette, no people, no text."
+      ]
+    },
+    "models": {
+      "diffusion": "stabilityai/sd-turbo",
+      "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+      "clip": "openai/clip-vit-large-patch14",
+      "clip_rev": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+      "style_features": "TorchVision VGG19 IMAGENET1K_V1"
+    },
+    "generation": {
+      "steps": 1,
+      "guidance": 0,
+      "size": 512,
+      "device": "cpu",
+      "dtype": "float32",
+      "threads": 3,
+      "interop": 1
+    },
+    "stylization": {
+      "size": 192,
+      "content_layer": "relu4_2",
+      "style_layers": [
+        "relu1_1",
+        "relu2_1",
+        "relu3_1",
+        "relu4_1",
+        "relu5_1"
+      ],
+      "ratio": 0.01,
+      "init": "content",
+      "steps": 40,
+      "color": "full",
+      "seed": 101,
+      "style_scale": 10000.0,
+      "threads": 3,
+      "interop": 1
+    },
+    "post": {
+      "name": "unsharp",
+      "amount": 1.0,
+      "sigma": 1.0,
+      "order": "after style"
+    },
+    "hashes": {
+      "spec": "02ff42bc8389b0668f9beb6c8ec8ae327c177bf25e223816d480af9195794732",
+      "assistant": "26bafbe8634f4f45f71183681290cb88d7ba981bcd3b5a0b15049dfa51189627",
+      "student": "9bc5572e9b3e89f7bbe1e614bcb037b1938bc254dd3af741f4ce6f212a90db51",
+      "style_file": "afb43a421affc3827731210fd986f882c13959139bf1507d92f4e8f281d20773",
+      "source_zip": "6c67b1df3017b82727a071038dd6f01a09920eb3ce8c4bf1b422d34715b64523",
+      "launcher": "5cb9ce3ba7a03c35424687577745dba01b44b96c521818531fbe47c35c741049",
+      "protocol_code": "91bb28d02750ee5502cab2d7444e579d3d1355bdaa0038f40426d161f7129abe"
+    },
+    "software": {
+      "python": "3.11.11",
+      "machine": "x86_64",
+      "platform": "Linux-6.8.0-137-generic-x86_64-with-glibc2.35",
+      "packages": {
+        "torch": "2.4.1+cpu",
+        "torchvision": "0.19.1+cpu",
+        "diffusers": "0.32.2",
+        "transformers": "4.57.6",
+        "numpy": "2.1.3",
+        "Pillow": "11.1.0",
+        "safetensors": "0.8.0",
+        "huggingface-hub": "0.36.2"
+      }
+    },
+    "mark": "Создано с применением ИИ"
+  },
+  "records": "records/",
+  "metrics": "metrics.json",
+  "repeat": "repeat.json",
+  "ratings": "ratings/ (сначала без раскрытия ключа)"
+}

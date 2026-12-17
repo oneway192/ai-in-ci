@@ -1,0 +1,39 @@
+Cannot initialize model with low cpu memory usage because `accelerate` was not found in the environment. Defaulting to `low_cpu_mem_usage=False`. It is strongly recommended to install `accelerate` for faster and less memory-intense model loading. You can do so with: 
+```
+pip install accelerate
+```
+.
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:11<00:46, 11.53s/it]Loading pipeline components...:  40%|████      | 2/5 [00:11<00:14,  4.91s/it]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  80%|████████  | 4/5 [00:11<00:01,  1.87s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:13<00:00,  2.76s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+A2 generate OK
+A3 generate OK
+A4 generate OK
+A5 generate OK
+A6 generate OK
+B2 generate OK
+B3 generate OK
+B4 generate OK
+B5 generate OK
+B6 generate OK
+A2 style OK
+A3 style OK
+A4 style OK
+A5 style OK
+A6 style OK
+B2 style OK
+B3 style OK
+B4 style OK
+B5 style OK
+B6 style OK
+Покажите оценщикам только blind_public/ и инструкцию с критериями. Ключ не раскрывайте.
+Cannot initialize model with low cpu memory usage because `accelerate` was not found in the environment. Defaulting to `low_cpu_mem_usage=False`. It is strongly recommended to install `accelerate` for faster and less memory-intense model loading. You can do so with: 
+```
+pip install accelerate
+```
+.
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00, 16.86it/s]Loading pipeline components...:  80%|████████  | 4/5 [00:01<00:00,  3.00it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:15<00:00,  4.52s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:15<00:00,  3.13s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+FULL_DONE
